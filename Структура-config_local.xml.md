@@ -1,4 +1,4 @@
-`<?xml version="1.0" encoding="UTF-8"?>
+```<?xml version="1.0" encoding="UTF-8"?>
 <config>
 	<local>
 		<moto>... зри в корень!</moto>
@@ -10,4 +10,4 @@
                         <usertype>заведующий кафедрой</usertype>
 		</localuser>
 	</local>
-</config>`
+</config>```
