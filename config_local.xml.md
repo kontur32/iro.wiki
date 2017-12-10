@@ -3,11 +3,11 @@
 	<local>
 		<moto>... зри в корень!</moto>
 		<base_url>http://localhost:8984/иро</base_url>
+		<web_url>http://localhost:8984/иро/web</web_url>
 		<root>C:\Users\Пользователь\Downloads\ИРО\данные\</root>
-		<localuser alias = "акк">
+		<localuser alias = "калинин">
 			<name>Калинин Александр</name>
 			<usertype>руководитель курсов</usertype>
-                        <usertype>заведующий кафедрой</usertype>
 		</localuser>
 	</local>
 </config>```
